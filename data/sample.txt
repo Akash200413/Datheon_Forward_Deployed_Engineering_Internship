@@ -1,0 +1,11 @@
+Datheon FDE Engineering Internship
+
+This project is an AI-powered document processing and question answering system.
+
+The system supports PDF, DOCX, and TXT documents.
+
+It uses Python, FastAPI, Sentence Transformers, and ChromaDB.
+
+Documents are converted into text, split into smaller chunks, and transformed into vector embeddings.
+
+The vector database stores these embeddings for semantic search and information retrieval.

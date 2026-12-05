@@ -1,0 +1,34 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Testing and cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# ChromaDB local database
+data/chroma_db/
+
+# Temporary uploads
+data/uploads/
+
+# Generated cache
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

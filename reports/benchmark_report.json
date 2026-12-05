@@ -1,0 +1,60 @@
+{
+    "project": "Datheon FDE Engineering Internship",
+    "generated_at": "2026-12-05T12:32:02.297025+00:00",
+    "configuration": {
+        "embedding_model": "all-MiniLM-L6-v2",
+        "vector_database": "ChromaDB",
+        "distance_metric": "cosine",
+        "chunk_size": 1000,
+        "chunk_overlap": 200,
+        "semantic_similarity_threshold": 0.55
+    },
+    "ingestion_benchmark": {
+        "total_documents": 3,
+        "successful": 3,
+        "failed": 0,
+        "total_chunks": 9,
+        "total_ingestion_time_seconds": 0.4844,
+        "average_time_per_document_seconds": 0.1615,
+        "details": [
+            {
+                "filename": "sample.txt",
+                "total_chunks": 6,
+                "department": "Engineering",
+                "access_tier": "Internal",
+                "date": "2026-12-05",
+                "ingestion_id": "f6bffe2f19b741c2a26808bf7f73605e",
+                "status": "success"
+            },
+            {
+                "filename": "test.csv",
+                "total_chunks": 1,
+                "department": "Engineering",
+                "access_tier": "Internal",
+                "date": "2026-12-05",
+                "ingestion_id": "8cf7c537e4cc465e9a44ba42e52fec7e",
+                "status": "success"
+            },
+            {
+                "filename": "test.md",
+                "total_chunks": 2,
+                "department": "Engineering",
+                "access_tier": "Internal",
+                "date": "2026-12-05",
+                "ingestion_id": "338e9a1b8ead4172b1f0af277e49e12d",
+                "status": "success"
+            }
+        ]
+    },
+    "retrieval_benchmark": {
+        "query": "What is the Datheon project?",
+        "iterations": 5,
+        "filters": {
+            "department": "Engineering",
+            "access_tier": "Internal"
+        },
+        "average_retrieval_time_seconds": 0.0205,
+        "minimum_retrieval_time_seconds": 0.0144,
+        "maximum_retrieval_time_seconds": 0.0422
+    }
+}
