@@ -273,8 +273,9 @@ Benchmark results are automatically saved to `reports/benchmark_report.json`.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Akash200413 Datheon-FDE-Engineering-Internship.git
-cd Datheon-FDE-Engineering-Internship
+
+git clone https://github.com/Akash200413/Datheon_Forward_Deployed_Engineering_Internship.git
+cd Datheon_Forward_Deployed_Engineering_Internship
 ```
 
 ### 2. Create a Virtual Environment
