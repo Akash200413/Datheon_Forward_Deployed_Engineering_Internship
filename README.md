@@ -1,4 +1,5 @@
-# Datheon FDE Engineering Internship
+# LegacyLens
+### Datheon FDE Engineering Internship
 
 ## Project Title
 
@@ -79,7 +80,7 @@ The application follows a modular architecture with separate components for docu
              v                       v
        Semantic Retrieval      Metadata Filtering
              |                 (Department,
-             |                  Access Tier,Date)
+             |                  Access Tier)
              +-----------+-----------+
                          |
                          v
@@ -92,6 +93,26 @@ The application follows a modular architecture with separate components for docu
               benchmark_report.json
 
 ```
+
+## Technology Stack
+
+| Category | Technology |
+|---|---|
+| Programming Language | Python 3.12 |
+| Backend Framework | FastAPI |
+| API Documentation | Swagger UI (OpenAPI) |
+| Embedding Model | Sentence Transformers |
+| Pre-trained Model | all-MiniLM-L6-v2 |
+| Vector Database | ChromaDB |
+| Similarity Metric | Cosine Similarity |
+| PDF Processing | PyPDF |
+| Word Document Processing | python-docx |
+| Data Processing | Python CSV Module |
+| Containerization | Docker |
+| Container Orchestration | Docker Compose |
+| Testing Framework | Pytest |
+| Version Control | Git and GitHub |
+
 
 ## Supported Document Formats
 
@@ -128,8 +149,7 @@ ChromaDB is used for persistent vector storage and similarity search.
 - Metadata filtering by department and access tier.
 - Persistent database storage.
 - Unique IDs for each document ingestion.
-- Upsert support for document updates.
-
+- Upsert-based vector record storage using unique ingestion identifiers.
 ## API Endpoints
 
 The application provides REST API endpoints through FastAPI.
@@ -253,8 +273,8 @@ Benchmark results are automatically saved to `reports/benchmark_report.json`.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
-cd Datheon_FDE_Engineering_Internship
+git clone https://github.com/Akash200413 Datheon-FDE-Engineering-Internship.git
+cd Datheon-FDE-Engineering-Internship
 ```
 
 ### 2. Create a Virtual Environment
