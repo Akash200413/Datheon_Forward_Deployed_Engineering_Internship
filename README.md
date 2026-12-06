@@ -211,31 +211,24 @@ The endpoint retrieves relevant document content and returns it as the answer co
 
 ## Performance Benchmarking
 
-The ingestion and retrieval performance of the system was evaluated using three sample documents.
+The project includes an ingestion and retrieval benchmarking module to evaluate document processing and semantic search performance.
 
 ### Ingestion Benchmark
 
-| Metric | Result |
-|---|---:|
-| Total Documents | 3 |
-| Successful Documents | 3 |
-| Failed Documents | 0 |
-| Total Chunks Generated | 9 |
-| Total Ingestion Time | 0.4844 seconds |
-| Average Time per Document | 0.1615 seconds |
+- Total documents processed: 3
+- Successfully ingested: 3
+- Failed documents: 0
+- Total chunks generated: 9
+- Total ingestion time: 0.3821 seconds
+- Average ingestion time per document: 0.1274 seconds
 
 ### Retrieval Benchmark
 
-Retrieval performance was measured over five iterations using the query:
-
-`What is the Datheon project?`
-
-| Metric | Result |
-|---|---:|
-| Iterations | 5 |
-| Average Retrieval Time | 0.0205 seconds |
-| Minimum Retrieval Time | 0.0144 seconds |
-| Maximum Retrieval Time | 0.0422 seconds |
+- Query: "What is the Datheon project?"
+- Iterations: 5
+- Average retrieval time: 0.0209 seconds
+- Minimum retrieval time: 0.0130 seconds
+- Maximum retrieval time: 0.0331 seconds
 
 ### Benchmark Configuration
 
@@ -245,7 +238,6 @@ Retrieval performance was measured over five iterations using the query:
 - Chunk Size: 1000 characters
 - Chunk Overlap: 200 characters
 - Semantic Similarity Threshold: 0.55
-- Metadata Filters: Engineering department and Internal access tier
 
 Benchmark results are automatically saved to `reports/benchmark_report.json`.
 

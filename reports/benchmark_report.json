@@ -1,6 +1,6 @@
 {
     "project": "Datheon FDE Engineering Internship",
-    "generated_at": "2026-12-05T12:32:02.297025+00:00",
+    "generated_at": "2026-12-06T07:30:48.229804+00:00",
     "configuration": {
         "embedding_model": "all-MiniLM-L6-v2",
         "vector_database": "ChromaDB",
@@ -14,16 +14,16 @@
         "successful": 3,
         "failed": 0,
         "total_chunks": 9,
-        "total_ingestion_time_seconds": 0.4844,
-        "average_time_per_document_seconds": 0.1615,
+        "total_ingestion_time_seconds": 0.3821,
+        "average_time_per_document_seconds": 0.1274,
         "details": [
             {
                 "filename": "sample.txt",
                 "total_chunks": 6,
                 "department": "Engineering",
                 "access_tier": "Internal",
-                "date": "2026-12-05",
-                "ingestion_id": "f6bffe2f19b741c2a26808bf7f73605e",
+                "date": "2026-12-06",
+                "ingestion_id": "d00f1d8f07064b51873e35b0fcb8cf44",
                 "status": "success"
             },
             {
@@ -31,8 +31,8 @@
                 "total_chunks": 1,
                 "department": "Engineering",
                 "access_tier": "Internal",
-                "date": "2026-12-05",
-                "ingestion_id": "8cf7c537e4cc465e9a44ba42e52fec7e",
+                "date": "2026-12-06",
+                "ingestion_id": "8a2414b18750403b90d5f231db7cd154",
                 "status": "success"
             },
             {
@@ -40,8 +40,8 @@
                 "total_chunks": 2,
                 "department": "Engineering",
                 "access_tier": "Internal",
-                "date": "2026-12-05",
-                "ingestion_id": "338e9a1b8ead4172b1f0af277e49e12d",
+                "date": "2026-12-06",
+                "ingestion_id": "03a112afff3b403abe81c68fe4c91d81",
                 "status": "success"
             }
         ]
@@ -53,8 +53,8 @@
             "department": "Engineering",
             "access_tier": "Internal"
         },
-        "average_retrieval_time_seconds": 0.0205,
-        "minimum_retrieval_time_seconds": 0.0144,
-        "maximum_retrieval_time_seconds": 0.0422
+        "average_retrieval_time_seconds": 0.0209,
+        "minimum_retrieval_time_seconds": 0.013,
+        "maximum_retrieval_time_seconds": 0.0331
     }
 }
